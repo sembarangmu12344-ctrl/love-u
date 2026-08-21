@@ -1,0 +1,4 @@
+Folder untuk menyimpan video
+Letakkan file video Anda di sini dengan nama:
+- special-video.mp4 (akan otomatis dimuat)
+- atau nama lain sesuai keinginan
